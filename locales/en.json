@@ -462,8 +462,8 @@
         "story02": {
           "title": "About the Product",
           "description": "A short video introducing ICHU and showing how its smart collar and platform help farmers monitor their herd.",
-          "frameLabel": "Play the About the Product video on SharePoint",
-          "actionLabel": "Watch video on SharePoint"
+          "frameLabel": "About the Product video on YouTube",
+          "actionLabel": "Watch video on YouTube"
         }
       },
       "metadata": {

@@ -462,8 +462,8 @@
         "story02": {
           "title": "Sobre el producto",
           "description": "Un video breve que presenta ICHU y muestra cómo su collar inteligente y su plataforma ayudan a los ganaderos a monitorear su hato.",
-          "frameLabel": "Reproducir en SharePoint el video Sobre el producto",
-          "actionLabel": "Ver video en SharePoint"
+          "frameLabel": "Video Sobre el producto en YouTube",
+          "actionLabel": "Ver video en YouTube"
         }
       },
       "metadata": {
