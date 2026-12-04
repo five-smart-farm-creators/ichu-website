@@ -6,6 +6,10 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Cha
 
 ## Unreleased
 
+### Changed
+
+- Embed the About the Team video from YouTube on the Web & Media page.
+
 ## [1.0.0] - 2026-12-02
 
 ### Changed
