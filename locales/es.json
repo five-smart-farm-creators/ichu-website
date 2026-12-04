@@ -456,8 +456,8 @@
         "story01": {
           "title": "Sobre el equipo",
           "description": "Conoce al equipo de ICHU y descubre cómo organizamos el trabajo, colaboramos y aplicamos enfoques como Scrum y Lean.",
-          "frameLabel": "Reproducir en SharePoint el video Sobre el equipo",
-          "actionLabel": "Ver video en SharePoint"
+          "frameLabel": "Video Sobre el equipo en YouTube",
+          "actionLabel": "Ver video en YouTube"
         },
         "story02": {
           "title": "Sobre el producto",
